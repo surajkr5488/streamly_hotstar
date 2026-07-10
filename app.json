@@ -1,31 +1,43 @@
 {
   "expo": {
     "name": "Streamly",
-    "slug": "mini-lms",
+    "slug": "streamly_hotstar",
     "version": "1.0.0",
     "orientation": "default",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
     "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
       "backgroundColor": "#0B0D17"
     },
-    "assetBundlePatterns": ["**/*"],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
     "ios": {
       "supportsTablet": true
     },
     "android": {
-      "package": "com.surajkr5488.minilms",
+      "package": "com.surajkr5488.streamlyhotstar",
+      "edgeToEdgeEnabled": true,
       "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#0B0D17"
       }
     },
     "web": {
-      "bundler": "metro"
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png"
     },
     "extra": {
       "eas": {
-        "projectId": "467491e2-0c19-4180-8c95-a6ca4c5858f2"
+        "projectId": "a19b34c7-7e00-46cb-b2e3-e5311ba20abd"
       }
-    }
+    },
+    "owner": "surajkr5488",
+    "plugins": [
+      "expo-secure-store",
+      "expo-video"
+    ]
   }
 }

@@ -72,7 +72,7 @@ export function SearchScreen({ navigation }: MainTabScreenProps<"Search">) {
       <View className="px-4 pb-3">
         <View
           className="flex-row items-center px-3 rounded-xl"
-          style={{ backgroundColor: colors.surfaceAlt, height: 44 }}
+          style={{ backgroundColor: colors.surfaceAlt, height: 44, marginTop: 20 }}
         >
           <MaterialCommunityIcons name="magnify" size={20} color={colors.muted} />
           <TextInput
