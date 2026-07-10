@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Streamly",
+    "slug": "mini-lms",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#0B0D17"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.surajkr5488.minilms",
+      "adaptiveIcon": {
+        "backgroundColor": "#0B0D17"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "467491e2-0c19-4180-8c95-a6ca4c5858f2"
+      }
+    }
+  }
+}
